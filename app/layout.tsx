@@ -14,7 +14,7 @@ const fredoka = Fredoka({
 
 export const metadata: Metadata = {
   title: 'Água: A Vida em Nossas Mãos | Colégio Godomá',
-  description: 'Projeto educacional sobre conservação da água - Programa Agrinho 2024',
+  description: 'Projeto educacional sobre conservação da água - Programa Agrinho 2026 - Responsável: Nathália de Cristo',
   generator: 'v0.app',
   icons: {
     icon: [

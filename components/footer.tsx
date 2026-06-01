@@ -46,12 +46,17 @@ export function Footer() {
           <div className="flex flex-col items-center justify-between gap-4 text-center md:flex-row md:text-left">
             <div className="rounded-lg bg-primary/10 px-4 py-2">
               <span className="text-sm font-medium text-primary">
-                Programa Agrinho 2024
+                Programa Agrinho 2026
               </span>
             </div>
-            <p className="flex items-center gap-1 text-sm text-muted-foreground">
-              Feito com <Heart className="h-4 w-4 text-red-500" /> pelos alunos do Colégio Godomá
-            </p>
+            <div className="flex flex-col items-center gap-1 md:items-end">
+              <p className="text-sm font-medium text-foreground">
+                Responsável: Nathália de Cristo
+              </p>
+              <p className="flex items-center gap-1 text-sm text-muted-foreground">
+                Feito com <Heart className="h-4 w-4 text-red-500" /> pelos alunos do Colégio Godomá
+              </p>
+            </div>
           </div>
         </div>
       </div>
